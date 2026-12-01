@@ -1,2 +1,2 @@
 import os
-print(os.listdir())g
+print(os.listdir())
